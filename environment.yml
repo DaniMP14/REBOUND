@@ -1,0 +1,12 @@
+name: rebound-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - ipykernel
+  - pip
+  - pip:
+      - rebound==5.2.3
